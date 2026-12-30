@@ -1,8 +1,12 @@
 # Multi-VFO for SDR#
 
-Preview **0.3.0.0** · DX Central Studio · SDR# 1922 Beta / .NET 10 on Windows. The installed version appears in the dock and full interface. AnyCPU assembly; see VALIDATION.md for actual tested hosts.
+Preview **0.3.1.0** · DX Central Studio · SDR# 1922 Beta / .NET 10 on Windows. The installed version appears in the dock and full interface. AnyCPU assembly; see VALIDATION.md for actual tested hosts.
 
 Keep any number of quick-switch VFO memories. Each saves frequency, label, demodulator mode, filter bandwidth, button color, group, spectrum-marker choice and Auto Tune inclusion choice. One receiver/VFO is active at a time.
+
+## Changes in 0.3.1
+
+The compact dock now keeps the Auto Tune enable checkbox and live countdown/status beside Power, Pause/Resume, Show Full and the layout menu when the panel is wide enough. Narrow docks use a second header line above the VFOs. Long status text is shortened to fit; hover for the full text. The former checkbox/status rows below the VFO list are removed. Scanning behavior, settings and saved memories are unchanged.
 
 ## Changes in 0.3.0
 
